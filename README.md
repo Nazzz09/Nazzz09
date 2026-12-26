@@ -1,13 +1,13 @@
 # Hi, I'm Naitik Jaiswal 👋
 
-### BTech CSE (AI + ML) Student · Full-Stack Web Developer · AI Enthusiast
+### BTech CSE (AI + ML) Student · DATA ANALYST · AI Enthusiast
 
 I build practical web applications with modern tools — from an AI-powered railway maintenance planner to a live home-services booking platform used by real customers and service providers.
 
 - 🎓 BTech in Computer Science & Engineering (Artificial Intelligence & Machine Learning) at **Shri Ramswaroop Memorial University, Barabanki**
 - 🔭 Currently working on **HelpHub** and AI-driven planning tools
-- 🌱 Interested in Machine Learning, full-stack development and building products that solve everyday problems
-- 💡 I like turning ideas into deployed, working products — not just prototypes
+-  Interested in Machine Learning, full-stack development and building products that solve everyday problems
+-  I like turning ideas into deployed, working products — not just prototypes
 
 ---
 
